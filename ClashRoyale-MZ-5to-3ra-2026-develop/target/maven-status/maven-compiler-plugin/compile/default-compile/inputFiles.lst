@@ -1,0 +1,16 @@
+C:\git\Pelea\ClashRoyale-MZ-5to-3ra-2026-develop\src\main\java\clashroyale\ApiApplication.java
+C:\git\Pelea\ClashRoyale-MZ-5to-3ra-2026-develop\src\main\java\clashroyale\controller\ArmaController.java
+C:\git\Pelea\ClashRoyale-MZ-5to-3ra-2026-develop\src\main\java\clashroyale\controller\AtaqueController.java
+C:\git\Pelea\ClashRoyale-MZ-5to-3ra-2026-develop\src\main\java\clashroyale\controller\PeleadorController.java
+C:\git\Pelea\ClashRoyale-MZ-5to-3ra-2026-develop\src\main\java\clashroyale\entidades\Arma.java
+C:\git\Pelea\ClashRoyale-MZ-5to-3ra-2026-develop\src\main\java\clashroyale\entidades\Ataque.java
+C:\git\Pelea\ClashRoyale-MZ-5to-3ra-2026-develop\src\main\java\clashroyale\entidades\Peleador.java
+C:\git\Pelea\ClashRoyale-MZ-5to-3ra-2026-develop\src\main\java\clashroyale\iservice\ArmaIservice.java
+C:\git\Pelea\ClashRoyale-MZ-5to-3ra-2026-develop\src\main\java\clashroyale\iservice\AtaqueIservice.java
+C:\git\Pelea\ClashRoyale-MZ-5to-3ra-2026-develop\src\main\java\clashroyale\iservice\PeleadorIservice.java
+C:\git\Pelea\ClashRoyale-MZ-5to-3ra-2026-develop\src\main\java\clashroyale\repository\ArmaRepository.java
+C:\git\Pelea\ClashRoyale-MZ-5to-3ra-2026-develop\src\main\java\clashroyale\repository\AtaqueRepository.java
+C:\git\Pelea\ClashRoyale-MZ-5to-3ra-2026-develop\src\main\java\clashroyale\repository\PeleadorRepository.java
+C:\git\Pelea\ClashRoyale-MZ-5to-3ra-2026-develop\src\main\java\clashroyale\service\ArmaService.java
+C:\git\Pelea\ClashRoyale-MZ-5to-3ra-2026-develop\src\main\java\clashroyale\service\AtaqueService.java
+C:\git\Pelea\ClashRoyale-MZ-5to-3ra-2026-develop\src\main\java\clashroyale\service\PeleadorService.java
